@@ -88,6 +88,10 @@
     (global-unset-key (kbd (format "C-%d" n)))
     (global-unset-key (kbd (format "M-%d" n)))))
 
+(use-package project
+  :custom
+  (project-vc-extra-root-markers '("composer.json")))
+
 (use-package delight
   :ensure t)
 
