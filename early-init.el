@@ -10,9 +10,7 @@
 
 (setq
  package-user-dir
- (expand-file-name "emacs/site-lisp/elpa" (xdg-data-home))
- treesit-extra-load-path
- (list (expand-file-name "emacs/treesit" (xdg-data-home))))
+ (expand-file-name "emacs/site-lisp/elpa" (xdg-data-home)))
 
 (provide 'early-init)
 ;;; early-init.el ends here
