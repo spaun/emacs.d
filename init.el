@@ -404,7 +404,7 @@
           "--no-interaction"
           "--quiet"
           "--using-cache=no"
-          file))
+          inplace))
   (setf (alist-get 'php-ts-mode apheleia-mode-alist)
         'php-cs-fixer)
   ;; Organize imports first, then format.
