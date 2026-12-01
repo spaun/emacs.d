@@ -499,7 +499,15 @@
         evil-want-keybinding nil
         evil-undo-system 'undo-redo)
   :config
-  (evil-mode 1))
+  (evil-mode 1)
+  (evil-set-leader '(normal visual) (kbd "SPC"))
+  (evil-define-key '(normal visual) 'global
+    (kbd "<leader>e") #'dirvish-side
+    (kbd "<leader>gg") #'magit-status
+    (kbd "<leader>SPC") #'project-find-file
+    (kbd "<leader>,") #'consult-buffer
+    (kbd "<leader>/") #'consult-ripgrep
+    (kbd "<leader>sl") #'consult-line))
 
 (use-package evil-collection
   :after evil
@@ -509,6 +517,7 @@
   ;; Regular Dired buffers.
   (with-eval-after-load 'dired
     (evil-define-key 'normal dired-mode-map
+      (kbd "SPC") nil
       "a" #'my-dired-create-file-or-directory
       "h" #'dired-up-directory
       "l" #'dired-find-file
