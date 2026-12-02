@@ -105,7 +105,8 @@
   (pinentry-start))
 
 (use-package autorevert
-  :delight auto-revert-mode)
+  :delight auto-revert-mode
+  :hook org-mode)
 
 (use-package abbrev
   :delight)
@@ -654,7 +655,6 @@
   (require 'org-protocol)
   (epa-file-enable)
   (org-crypt-use-before-save-magic)
-  (auto-revert-mode 1)
   (setf (alist-get "go" org-src-lang-modes nil nil #'equal) 'go-ts
         (alist-get "php" org-src-lang-modes nil nil #'equal) 'php-ts)
   (setq
@@ -699,7 +699,6 @@
   :config
   (require 'org-roam-protocol)
   (org-roam-db-autosync-mode -1)
-  (auto-revert-mode 1)
   (add-to-list 'display-buffer-alist
                '("\\*org-roam\\*"
                  (display-buffer-in-direction)
