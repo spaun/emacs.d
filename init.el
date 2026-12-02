@@ -306,10 +306,6 @@
    treesit-enabled-modes t
    treesit-auto-install-grammar 'ask))
 
-(use-package eglot
-  :defines
-  eglot-server-programs)
-
 (use-package dired
   :config
   (setq dired-listing-switches
@@ -441,15 +437,6 @@
   :ensure t
   :config
   (setq avy-background t))
-
-(use-package claude-code-ide
-  :vc (:url "https://github.com/manzaltu/claude-code-ide.el" :rev :newest)
-  :ensure t
-  :bind ("C-c C-'" . claude-code-ide-menu)
-  :config
-  (claude-code-ide-emacs-tools-setup)
-  (setq
-   claude-code-ide-terminal-backend 'vterm))
 
 (use-package mise
   :ensure t
@@ -733,7 +720,7 @@
 
 (load custom-file)
 
-(dolist  (p '(my-mu4e my-transmission my-functions))
+(dolist (p '(my-mu4e my-functions))
   (require p nil t))
 
 (provide 'init)
