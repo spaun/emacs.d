@@ -676,7 +676,6 @@
 
 (use-package org-roam
   :ensure t
-  :after org
   :custom
   (org-roam-directory "~/Store/org-roam")
   (org-roam-completion-everywhere t)
