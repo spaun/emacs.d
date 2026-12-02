@@ -119,7 +119,7 @@
   :ensure t
   :init
   (setq no-littering-var-directory
-        (expand-file-name "emacs/" (xdg-data-home)))
+        (expand-file-name "emacs/" (xdg-state-home)))
   :config
   (add-to-list 'load-path no-littering-etc-directory)
   (no-littering-theme-backups)
