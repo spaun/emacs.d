@@ -685,6 +685,8 @@
   (org-roam-completion-everywhere t)
   :config
   (require 'org-roam-protocol)
+  ;; sync called from systemd unit on fs change because roam directory
+  ;; is synced by network
   (org-roam-db-autosync-mode -1)
   (add-to-list 'display-buffer-alist
                '("\\*org-roam\\*"
