@@ -628,7 +628,6 @@
 
 (use-package org
   :pin gnu
-  :demand
   :defines
   org-html-doctype
   org-html-htmlize-output-type
@@ -678,7 +677,6 @@
 
 (use-package org-roam
   :ensure t
-  :demand
   :after org
   :custom
   (org-roam-directory "~/Store/org-roam")
