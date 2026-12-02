@@ -488,8 +488,7 @@
   (evil-undo-system 'undo-redo)
   :init
   (setq evil-want-integration t
-        evil-want-keybinding nil
-        evil-undo-system 'undo-redo)
+        evil-want-keybinding nil)
   :config
   (evil-mode 1)
   (evil-set-leader '(normal visual) (kbd "SPC"))
