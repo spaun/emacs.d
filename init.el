@@ -90,7 +90,11 @@
 
 (use-package project
   :custom
-  (project-vc-extra-root-markers '("composer.json")))
+  (project-vc-extra-root-markers '(
+                                   "composer.json"
+                                   "go.mod"
+                                   "packages.json"
+                                   "pyproject.toml")))
 
 (use-package delight
   :ensure t)
