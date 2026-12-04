@@ -26,6 +26,7 @@
   (default-input-method "russian-computer")
   :config
   (deactivate-input-method)
+  (editorconfig-mode 1)
   (setq-default
    y-or-n-p-use-read-key t
    ;; Forbid tabs by default
